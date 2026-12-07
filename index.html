@@ -21,7 +21,7 @@
 <link rel="artifact-thumbnail" href="og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M10 12h44v26c0 12-10 18-22 24C20 56 10 50 10 38z' fill='%23F5EFE4' stroke='%237E9B7A' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='22' fill='%234F6F4E' text-anchor='middle'%3EHI%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Tiro+Devanagari+Hindi&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#F5EFE4;--card:#FBF7F0;--sand:#EFC9A8;--sandd:#D9A982;--sandl:#F8E2CC;--sage:#7E9B7A;--saged:#3A5939;--gold:#8A5F1E;--ink:#2A2420;--soft:#4F443E;--mauve:#A97FA0;--pond:#2F6F98;
 --cap:Cinzel,'Trajan Pro',Georgia,serif;--script:Allura,'Snell Roundhand',cursive;--serif:'Cormorant Garamond',Georgia,serif;--ease:cubic-bezier(.22,.8,.2,1)}
@@ -53,6 +53,53 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--i,0)*120ms)}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== impact pass ===== */
+.gold{background:linear-gradient(100deg,#6A430C,#A87425 30%,#D9AE5C 48%,#9C6A1E 62%,#6A430C)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.itext .hn{filter:drop-shadow(0 1px 0 rgba(255,255,255,.9)) drop-shadow(0 8px 16px rgba(110,70,15,.35));line-height:1}
+.itext .hn .amp{font-size:.7em}
+@media(max-width:640px){.itext .hn{display:block;white-space:normal}.itext .hn .ln{display:block;font-size:clamp(58px,17vw,74px);line-height:.98}.itext .hn .amp{display:block;font-size:40px;line-height:.9}}
+.itext .std,.itext .dt{font-weight:600;color:#2A2018}
+.itext .tcw,.itext .vn{font-weight:600;color:#3A2E25}
+.itext .dt{font-size:clamp(19px,2.2vw,23px)}
+.head .t{filter:drop-shadow(0 1px 0 rgba(255,255,255,.7))}
+.cap{font-weight:600}
+/* scroll cue */
+.cue{color:#FFF6E6!important;background:rgba(70,22,32,.82);padding:12px 22px 12px;border-radius:999px;box-shadow:0 0 0 1px rgba(240,205,138,.7),0 10px 24px -10px rgba(0,0,0,.5);font:600 13px/1 var(--cap)!important;letter-spacing:.24em;display:flex!important;align-items:center;gap:10px}
+.cue::after{content:""!important;width:9px!important;height:9px!important;background:none!important;border-right:2px solid #F0CD8A;border-bottom:2px solid #F0CD8A;transform:rotate(45deg);animation:bounce 1.6s ease-in-out infinite!important;margin-top:-4px}
+@keyframes bounce{50%{translate:0 4px}}
+/* dark festive sections */
+.dsec{--ink:#FBF1DE;--soft:#EAD9C0;--saged:#F0CD8A;--card:rgba(255,248,235,.07);--sand:rgba(240,205,138,.4);--sandd:rgba(240,205,138,.5);color:#FBF1DE;background:radial-gradient(60% 50% at 50% 0%,#7A1E2E,transparent 75%),radial-gradient(50% 40% at 50% 100%,#5A1424,transparent 70%),#3A0A16!important;overflow:hidden;isolation:isolate}
+.dsec .gold{background:linear-gradient(100deg,#D9AE5C,#F7E2A8 40%,#E7C27A 55%,#C9963F 70%,#F3D898)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.dsec .head .t,.dsec .t{filter:drop-shadow(0 4px 16px rgba(0,0,0,.4))}
+.dsec .cap{color:#F0CD8A}
+.dsec .cdu{background:rgba(255,248,235,.08);box-shadow:inset 0 0 0 1px rgba(240,205,138,.55),inset 0 0 0 6px transparent,inset 0 0 0 7px rgba(240,205,138,.25)}
+.dsec .cdu b{color:#FFF6E6}.dsec .cdu span{color:#F0CD8A}
+.dsec .cdw{color:#F0CD8A}
+.dsec .rg li{color:#FFF6E6}.dsec .rg ul+ul{border-color:rgba(240,205,138,.4)}
+.dsec .kids li{background:rgba(255,248,235,.08);box-shadow:inset 0 0 0 1px rgba(240,205,138,.5);color:#FFF6E6}
+.wsec{background:radial-gradient(60% 50% at 50% 0%,#FFF3E2,transparent 70%),linear-gradient(180deg,#F8E4CF,#F3D6BE)!important}
+.rsec{background:radial-gradient(60% 50% at 50% 0%,#FFF1F0,transparent 70%),linear-gradient(180deg,#F7DCD8,#F1CBC6)!important}
+/* hanging lanterns */
+.sec.wsec,.sec.dsec,.sec.rsec{padding-top:clamp(170px,16vw,200px)}
+@media(max-width:640px){.itext .vn{display:none}}
+.lamps{position:absolute;left:0;right:0;top:0;height:0;pointer-events:none;z-index:0}
+.lamp{position:absolute;top:0;width:46px;transform-origin:50% 0;animation:swing 4.6s ease-in-out infinite alternate}
+.lamp svg{width:100%;display:block;overflow:visible}
+.lamp .gl{animation:flick 1.8s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes flick{0%{opacity:.55}40%{opacity:.9}70%{opacity:.65}100%{opacity:1}}
+.sec>.wrap{position:relative;z-index:1}
+/* diyas row */
+.diyas{display:flex;justify-content:center;gap:clamp(14px,4vw,40px);margin-top:clamp(40px,6vw,60px)}
+.diya{width:clamp(40px,7vw,56px)}.diya svg{width:100%;display:block;overflow:visible}
+.diya .fl{transform-box:fill-box;transform-origin:50% 100%;animation:fl 1.2s ease-in-out infinite alternate}
+.diya .hal{animation:flick 1.6s ease-in-out infinite alternate}
+@keyframes fl{0%{transform:scale(1,1) rotate(-3deg)}50%{transform:scale(.92,1.1) rotate(2deg)}100%{transform:scale(1.04,.95) rotate(-1deg)}}
+/* rising embers */
+.embers{position:absolute;inset:0;pointer-events:none;z-index:0}
+.embers i{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:#F7D98E;box-shadow:0 0 8px 2px rgba(247,200,110,.7);opacity:0;animation:rise var(--t) linear var(--d) infinite}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}100%{transform:translate(var(--x),-90vh);opacity:0}}
 </style>
 </head>
 <body class="locked">
@@ -97,6 +144,10 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 #introLogo .ltr{opacity:0;transform:translateY(24px);animation:bloom 1.4s var(--ease) 1.9s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes bloom{to{opacity:1;transform:none}}
+.shloka{text-align:center;font-family:"Tiro Devanagari Hindi",serif;color:var(--gold);opacity:0;animation:fade 1.4s ease .1s forwards}
+.shloka p{margin:0;font-size:clamp(15px,3.8vw,19px);line-height:1.6;color:#6E4A12}
+.shloka .g{font-size:clamp(19px,4.8vw,24px);color:#8A5F1E;margin-bottom:4px}
+.itext .ganesh{font:400 clamp(16px,2vw,20px)/1.3 "Tiro Devanagari Hindi",serif;color:#8A5F1E;margin-bottom:4px}
 .tagline{font:500 clamp(24px,5vw,30px)/1 var(--cap);letter-spacing:.06em;color:var(--ink);clip-path:inset(0 100% 0 0);animation:type 1.4s steps(9) 2.8s forwards}
 @keyframes type{to{clip-path:inset(0 0 0 0)}}
 .i-actions{display:grid;justify-items:center;gap:12px;opacity:0;animation:fade 1s ease 3.2s forwards}
@@ -106,6 +157,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .i-actions .small[aria-pressed=true]{background:rgba(169,121,47,.12)}
 </style>
 <div id="intro" role="dialog" aria-modal="true" aria-label="Wedding invitation">
+ <div class="shloka" lang="hi"><p class="g">॥ श्री गणेशाय नमः ॥</p><p>मंगलम् भगवान विष्णु, मंगलम् गरुड़ध्वजः ।</p><p>मंगलम् पुण्डरीकाक्षः, मंगलाय तनो हरिः ॥</p></div>
  <svg class="crest" id="introLogo" viewBox="0 -30 904 520" role="img" aria-label="H I monogram with a golden laurel, roses and a heart"><path class="stem" d="M462 404C380 352 250 296 70 262" fill="none" stroke="url(#lgGold)" stroke-width="4" stroke-linecap="round"/><g class="lf"><path d="M407.0 372.5C417.9 340.4 399.1 319.6 376.3 312.3C368.8 335.1 374.6 362.5 407.0 372.5Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M407.0 372.5L380.9 321.4" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M370.4 354.6C343.7 335.8 319.4 347.6 306.4 366.7C325.5 379.8 352.4 381.9 370.4 354.6Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M370.4 354.6L316.0 364.9" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M330.0 337.0C337.4 306.5 318.3 288.9 296.6 284.0C291.6 305.7 299.2 330.4 330.0 337.0Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M330.0 337.0L301.6 292.0" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M285.7 319.9C259.6 304.8 238.2 317.5 227.9 336.1C246.4 346.7 271.3 346.4 285.7 319.9Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M285.7 319.9L236.5 333.7" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M237.6 303.7C242.0 275.1 223.2 260.5 203.0 257.7C200.0 277.9 208.9 300.1 237.6 303.7Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M237.6 303.7L208.2 264.6" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M185.6 288.5C160.7 276.6 142.1 289.8 134.0 307.6C151.7 315.8 174.4 313.7 185.6 288.5Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M185.6 288.5L141.8 304.7" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M129.8 274.5C131.7 248.2 113.5 236.2 94.9 235.2C93.7 253.8 103.4 273.3 129.8 274.5Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M129.8 274.5L100.1 241.1" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M70.0 262.0C46.6 253.0 30.7 266.2 24.6 282.9C41.2 289.1 61.6 285.7 70.0 262.0Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M70.0 262.0L31.4 279.8" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M70.0 262.0C54.5 240.7 31.8 241.9 16.0 251.7C27.1 266.7 47.7 276.1 70.0 262.0Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M70.0 262.0L24.1 253.2" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><path class="stem" d="M478 404C645 362 735 236 684 52" fill="none" stroke="url(#lgGold)" stroke-width="4" stroke-linecap="round"/><g class="lf"><path d="M576.4 364.4C596.0 388.2 621.1 383.6 637.8 369.4C623.7 352.6 599.6 344.0 576.4 364.4Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M576.4 364.4L628.5 368.6" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M611.7 339.4C626.1 331.3 626.0 317.7 620.1 307.7C610.0 313.5 603.2 325.3 611.7 339.4Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M611.7 339.4L618.8 312.5" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M641.6 310.2C666.1 325.5 687.1 313.9 697.6 296.4C680.1 285.7 656.2 285.2 641.6 310.2Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M641.6 310.2L689.2 298.4" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M665.5 276.7C675.5 265.1 671.1 253.1 662.8 246.2C655.7 254.5 653.5 267.0 665.5 276.7Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M665.5 276.7L663.2 250.8" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M683.1 239.3C709.6 244.6 724.1 227.7 727.5 208.9C708.8 205.3 687.7 212.7 683.1 239.3Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M683.1 239.3L720.9 213.4" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M694.2 197.9C699.1 184.5 691.4 175.5 681.9 172.2C678.5 181.7 680.6 193.3 694.2 197.9Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M694.2 197.9L683.7 176.1" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M698.2 152.8C723.0 149.3 730.4 130.0 727.6 112.5C710.1 115.2 694.0 128.1 698.2 152.8Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M698.2 152.8L723.2 118.6" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M695.0 104.1C695.5 90.9 686.2 85.2 676.8 85.0C676.5 94.4 681.7 104.0 695.0 104.1Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M695.0 104.1L679.5 87.9" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M684.0 52.0C705.1 42.7 706.9 23.7 700.0 8.9C685.2 15.6 674.1 31.1 684.0 52.0Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M684.0 52.0L697.6 15.4" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><g class="lf"><path d="M684.0 52.0C695.4 30.6 685.3 12.3 670.8 3.2C662.9 18.4 663.4 39.2 684.0 52.0Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M684.0 52.0L672.8 10.5" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><path d="M333.1 338.3L315.2 357.1" stroke="url(#lgGold)" stroke-width="2.6" stroke-linecap="round"/><g class="bd"><path d="M315.2 357.1C303.3 356.4 299.2 364.6 300.0 373.0C308.3 373.4 316.3 368.9 315.2 357.1Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M315.2 357.1L302.2 370.6" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><path d="M631.5 321.2L654.4 328.3" stroke="url(#lgGold)" stroke-width="2.6" stroke-linecap="round"/><g class="bd"><path d="M654.4 328.3C659.1 339.1 668.3 339.2 675.5 334.8C672.1 327.1 664.5 321.9 654.4 328.3Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M654.4 328.3L672.3 333.8" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><path d="M695.1 192.3L717.9 184.8" stroke="url(#lgGold)" stroke-width="2.6" stroke-linecap="round"/><g class="bd"><path d="M717.9 184.8C728.0 191.0 735.5 185.6 738.8 177.9C731.6 173.7 722.4 173.9 717.9 184.8Z" fill="url(#lgLeaf)" stroke="url(#lgGold)" stroke-width="2.2"/><path d="M717.9 184.8L735.6 179.0" stroke="#B88A3E" stroke-width="1.4" opacity=".8"/></g><path d="M227.5 300.5Q205 255 186 222M245.5 294.5Q240 240 250 206" stroke="url(#lgGold)" stroke-width="3.2" fill="none" stroke-linecap="round"/><g class="fl"><g transform="translate(186 218) scale(1.25)"><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(-70)"/><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(-35)"/><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(0)"/><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(35)"/><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(70)"/><path d="M0 6C-6 0-5-12 0-16C5-12 6 0 0 6Z" fill="#F2A9B6"/><path d="M-10 8C-4 14 4 14 10 8" stroke="#B98A3A" stroke-width="2.4" fill="none"/></g><g transform="translate(251 202) scale(1.25)"><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(-70)"/><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(-35)"/><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(0)"/><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(35)"/><path d="M0 6C-9-4-7-20 0-24C7-20 9-4 0 6Z" fill="#E98C9E" stroke="#C9637A" stroke-width="1.2" transform="rotate(70)"/><path d="M0 6C-6 0-5-12 0-16C5-12 6 0 0 6Z" fill="#F2A9B6"/><path d="M-10 8C-4 14 4 14 10 8" stroke="#B98A3A" stroke-width="2.4" fill="none"/></g></g><path class="hrt" d="M470 470C430 440 410 420 412 400C414 382 434 374 450 382C460 386 466 394 470 402C474 394 480 386 490 382C506 374 526 382 528 400C530 420 510 440 470 470Z" fill="url(#lgPink)" stroke="url(#lgGold)" stroke-width="7" stroke-linejoin="round"/><g class="ltr" fill="url(#lgGold)" font-family="Cinzel, Georgia, serif" font-weight="600"><text x="428" y="252" font-size="260" text-anchor="middle">H</text><text x="586" y="350" font-size="228" text-anchor="middle">I</text></g></svg>
  <p class="tagline">#HIonLove</p>
  <div class="i-actions">
@@ -146,7 +198,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .itext{position:absolute;left:50%;translate:-50% 0;z-index:3;text-align:center;width:min(86vw,520px);color:var(--ink)}
 .itext>*{opacity:0;clip-path:inset(0 100% 0 0);transition:opacity .4s ease,clip-path 1.3s cubic-bezier(.5,0,.3,1)}
 .itext.show>*{opacity:1;clip-path:inset(0 -10% 0 -10%)}
-.itext .crestS{width:clamp(110px,14vw,150px);height:auto;margin:0 auto 6px;display:block}
+.itext .crestS{width:clamp(84px,12vw,140px);height:auto;margin:0 auto 6px;display:block}
 .itext .std{font:500 clamp(18px,2.4vw,23px)/1.2 var(--cap);letter-spacing:.08em}
 .itext .std em{font:400 1.5em/0 var(--script);color:var(--gold);letter-spacing:0;text-transform:none;padding:0 .08em}
 .itext .tcw{font:500 clamp(13px,1.5vw,15px)/1.5 var(--cap);letter-spacing:.12em;margin-top:10px}
@@ -170,10 +222,11 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
  <svg class="bg" id="sceneSvg" aria-hidden="true"></svg>
  <canvas id="bfly" aria-hidden="true"></canvas>
  <div class="itext" id="itext">
+  <p class="ganesh" lang="hi">॥ श्री गणेशाय नमः ॥</p>
   <svg class="crestS" viewBox="0 -30 904 520" aria-hidden="true"><use href="#logo"/></svg>
   <p class="std">Save <em>the</em> Date</p>
   <p class="tcw">To celebrate the wedding of</p>
-  <h1 class="nm gold">Himanshu &amp; Ishika</h1>
+  <h1 class="nm gold hn"><span class="ln">Himanshu</span><span class="amp"> &amp; </span><span class="ln">Ishika</span></h1>
   <p class="dt">18 January 2027</p>
   <p class="vn">Monk's Nirvanaa Hotel &amp; Resort, Indore</p>
  </div>
@@ -199,7 +252,8 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 #foilFx{pointer-events:none}
 .secret .btn{margin-top:30px}
 </style>
-<section class="sec secret" id="secret" aria-labelledby="sT">
+<section class="sec secret wsec" id="secret" aria-labelledby="sT">
+ <div class="lamps" data-lamps="5"></div>
  <div class="wrap">
   <div class="head"><p class="cap rv">A little secret</p><h2 class="t script gold rv" id="sT">Every forever has a beginning</h2></div>
   <div class="scard rv" id="scard">
@@ -222,12 +276,14 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 @media(max-width:520px){.cdg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <div class="frieze" aria-hidden="true"></div>
-<section class="sec" id="countdown" aria-labelledby="cdT">
+<section class="sec dsec" id="countdown" aria-labelledby="cdT">
+ <div class="lamps" data-lamps="7" data-tone="dark"></div><div class="embers" data-embers="22"></div>
  <div class="wrap">
   <div class="head"><p class="cap rv">Counting the days</p><h2 class="t script gold rv" id="cdT">Until forever</h2></div>
   <div class="cdg rv" id="cdg" role="timer"><div class="cdu"><b id="cD">0</b><span>Days</span></div><div class="cdu"><b id="cH">00</b><span>Hours</span></div><div class="cdu"><b id="cM">00</b><span>Minutes</span></div><div class="cdu"><b id="cS">00</b><span>Seconds</span></div></div>
   <p class="married script gold" id="married" hidden>Just Married</p>
   <p class="cdw rv">Monday · 18 January 2027 · 1:00 PM IST</p>
+  <div class="diyas" data-diyas="5"></div>
  </div>
 </section>
 
@@ -312,7 +368,8 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .dist div{text-align:center}.dist b{display:block;font:500 40px/1 var(--serif)}.dist span{font:500 13px/1.5 var(--cap);letter-spacing:.14em;color:var(--saged)}
 @media(max-width:520px){.vrow{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec venue" id="venue" aria-labelledby="vT">
+<section class="sec venue wsec" id="venue" aria-labelledby="vT">
+ <div class="lamps" data-lamps="5"></div>
  <div class="wrap">
   <div class="head"><p class="cap rv">The wedding</p><h2 class="t script gold rv" id="vT">Where we say I do</h2></div>
   <div class="vbox rv" style="position:relative">
@@ -321,7 +378,6 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
     <div><span>Date</span><b>Monday, 18 January 2027</b></div>
     <div><span>Time</span><b>1:00 PM<br><small style="font-size:17px;color:var(--soft)">Wedding followed by Reception</small></b></div>
     <div class="full"><span>Venue</span><b>Monk's Nirvanaa Hotel &amp; Resort<br><small style="font-size:17px;color:var(--soft)">MR 10 Road, Indore, Madhya Pradesh 453555, India</small></b></div>
-    <div class="full"><span>Dress code · Traditional</span><b>Men: Tuxedo / Jodhpuri / Suit<br>Women: Zari saree / Lehenga</b></div>
    </div>
    <div class="dist"><div><b>13 km</b><span>from Indore Airport</span></div><div><b>8 km</b><span>from Indore Junction</span></div></div>
    <p class="vnote">Please plan to arrive early on the morning of 17 January, in time for the Carnival.</p>
@@ -332,6 +388,12 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 
 <!-- ===== families ===== -->
 <style>
+.gp{text-align:center;margin:0 auto clamp(44px,6vw,64px);max-width:720px}
+.gp .gpn{font:500 italic clamp(26px,3.4vw,36px)/1.3 var(--serif);color:var(--ink);margin:8px 0 2px}
+.kids{margin:clamp(50px,7vw,80px) auto 0;max-width:820px;text-align:center}
+.kids .t2{font:400 clamp(46px,7vw,70px)/1.05 var(--script);margin:4px 0 18px}
+.kids ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px}
+.kids li{font:500 clamp(21px,2.4vw,25px)/1 var(--serif);padding:12px 20px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--sand)}
 .fams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(20px,4vw,50px);align-items:start;text-align:center}
 .fam h3{font:400 clamp(52px,7vw,72px)/1 var(--script)}
 .fam .who{font:500 12.5px/1.5 var(--cap);letter-spacing:.18em;color:var(--saged);margin-top:4px}
@@ -342,9 +404,11 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 @media(max-width:760px){.fams{grid-template-columns:minmax(0,1fr)}.fams .mid{width:auto;height:1px;background:linear-gradient(90deg,transparent,var(--sandd),transparent)}}
 </style>
 <div class="frieze" aria-hidden="true"></div>
-<section class="sec" id="families" aria-labelledby="fT">
+<section class="sec rsec" id="families" aria-labelledby="fT">
+ <div class="lamps" data-lamps="5"></div>
  <div class="wrap">
   <div class="head"><p class="cap rv">With the blessings of</p><h2 class="t script gold rv" id="fT">Our families</h2></div>
+  <div class="gp rv"><svg class="orn" viewBox="0 0 180 24" aria-hidden="true"><use href="#orn"/></svg><p class="cap">With the heavenly blessings of</p><p class="gpn">Late Bholu Ram Garg &amp; Late Smt. Savitri Devi</p><svg class="orn" viewBox="0 0 180 24" aria-hidden="true"><use href="#orn"/></svg></div>
   <div class="fams">
    <div class="fam rv"><h3 class="gold">Garg</h3><p class="who">The groom's family</p><ul><li><b>Mr. Anil Kumar Garg</b><span>Father of the Groom</span></li><li><b>Mrs. Neelam Garg</b><span>Mother of the Groom</span></li><li><b>Ayush, Himani &amp; Yug Mittal</b><span>Family of the groom's sister</span></li></ul></div>
    <div class="mid" aria-hidden="true"></div>
@@ -363,11 +427,14 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .rg li{font:500 clamp(20px,2vw,24px)/1.35 var(--serif)}
 @media(max-width:720px){.rg{grid-template-columns:minmax(0,1fr)}.rg ul+ul{border-left:0;border-top:1px solid var(--sand);padding-top:20px;margin-top:14px}}
 </style>
-<section class="sec rsvp" id="rsvp" aria-labelledby="rT">
+<section class="sec rsvp dsec" id="rsvp" aria-labelledby="rT">
+ <div class="lamps" data-lamps="7" data-tone="dark"></div><div class="embers" data-embers="22"></div>
  <div class="wrap">
   <h2 class="t gold rv" id="rT">RSVP</h2>
   <svg class="orn rv" viewBox="0 0 180 24" aria-hidden="true"><use href="#orn"/></svg>
   <div class="rg rv" id="rg"></div>
+  <div class="kids rv"><p class="cap">With love and excitement</p><h3 class="t2 gold">Special invitation from</h3><ul><li>Aadhya</li><li>Vivaan</li><li>Aashvi</li><li>Avisha</li><li>Akshiv</li><li>Yug</li><li>Aanvi</li><li>Mahika</li></ul></div>
+  <div class="diyas" data-diyas="7"></div>
  </div>
 </section>
 
@@ -571,7 +638,7 @@ const scene = $('#top'), sSvg = $('#sceneSvg'), couple = $('#couple'), peacock =
 let G, bf;
 function layoutHero() {
   G = buildScene(sSvg);
-  const ch = G.H * (G.portrait ? .36 : .5), cw = ch * 786 / 1000;
+  const ch = G.H * (G.portrait ? .3 : .5), cw = ch * 786 / 1000;
   couple.style.width = cw + 'px'; couple.style.top = (G.led - ch * .985) + 'px';
   couple.style.left = (G.portrait ? G.cx - cw * .66 : G.cx - G.aw * .5 - cw * .9) + 'px';
   const pkW = Math.min(G.W * .46, 300); peacock.style.width = pkW + 'px'; peacock.style.left = (G.portrait ? G.W - pkW * .92 : G.cx + G.aw * .5 + pkW * .02) + 'px'; peacock.style.transform = 'scaleX(-1)'; peacock.style.top = (G.led - pkW * 155 / 320) + 'px';
@@ -734,6 +801,22 @@ $('#rg').innerHTML = DATA.rsvp.map(g => `<ul>${g.map(n => `<li>${esc(n)}</li>`).
   // inside the Claude preview, links must be plain to open outside the page
   if (framed) $$('a[target="_blank"]').forEach(a => a.removeAttribute('target'));
 $('#waShare').href = 'https://wa.me/?text=' + encodeURIComponent(DATA.shareText + ' ' + location.href.split('#')[0]);
+
+
+/* ================= lanterns, diyas, embers ================= */
+{ const lamp = (dark, i) => `<svg viewBox="0 0 60 170" aria-hidden="true"><defs><radialGradient id="lg${i}" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#FFF4C8"/><stop offset=".5" stop-color="#FFC25A"/><stop offset="1" stop-color="#E07B1A" stop-opacity=".2"/></radialGradient></defs>
+   <path d="M30 0V58" stroke="${dark ? '#D9AE5C' : '#A87425'}" stroke-width="1.4" stroke-dasharray="3 2"/>
+   <ellipse class="gl" cx="30" cy="104" rx="${dark ? 46 : 34}" ry="${dark ? 46 : 34}" fill="url(#lg${i})" opacity=".7"/>
+   <path d="M20 58h20l6 12H14z" fill="#B88A3E"/><path d="M14 70h32l-3 54H17z" fill="url(#lg${i})"/>
+   <path d="M14 70h32l-3 54H17zM22 70l-1 54M30 70v54M38 70l1 54M15 88h30M16 106h28" fill="none" stroke="#8C5E1C" stroke-width="1.6"/>
+   <path d="M17 124h26l-6 10H23z" fill="#B88A3E"/><circle cx="30" cy="140" r="3" fill="#C9963F"/><path d="M30 143v18" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/></svg>`;
+  $$('[data-lamps]').forEach(h => { const n = innerWidth < 640 ? Math.min(3, +h.dataset.lamps) : +h.dataset.lamps, dark = h.dataset.tone === 'dark'; let o = '';
+    for (let i = 0; i < n; i++) { const x = (i + .5) / n * 100, drop = [0, 40, 14, 56, 22, 48, 8][i % 7]; o += `<div class="lamp" style="left:calc(${x.toFixed(1)}% - 23px);top:${drop - 20}px;animation-delay:${(-i * .9).toFixed(1)}s;width:${innerWidth < 640 ? 38 : 46}px">${lamp(dark, h.closest('section').id + i)}</div>` }
+    h.innerHTML = o });
+  const DIYA = (i) => `<svg viewBox="0 0 60 70" aria-hidden="true"><defs><radialGradient id="dg${i}" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#FFF6C8"/><stop offset=".45" stop-color="#FFC531"/><stop offset="1" stop-color="#FF6A00" stop-opacity="0"/></radialGradient></defs><ellipse class="hal" cx="30" cy="22" rx="24" ry="24" fill="url(#dg${i})" opacity=".6"/><path class="fl" d="M30 5C37 16 39 23 30 33C21 23 23 16 30 5Z" fill="url(#dg${i})"/><path d="M5 40h50c-2 14-12 22-25 22S7 54 5 40Z" fill="#B5541E"/><path d="M5 40h50c0 3-11 6-25 6S5 43 5 40Z" fill="#E28A3C"/><path d="M12 50q18 8 36 0" stroke="#F3C969" stroke-width="1.6" fill="none"/><circle cx="30" cy="54" r="2" fill="#F3C969"/></svg>`;
+  $$('[data-diyas]').forEach((h, k) => { h.innerHTML = Array.from({ length: +h.dataset.diyas }, (_, i) => `<span class="diya">${DIYA(k + '-' + i)}</span>`).join(''); $$('.fl,.hal', h).forEach((e, i) => e.style.animationDelay = (-(i * .37) % 1.3).toFixed(2) + 's') });
+  if (!reduced) $$('[data-embers]').forEach(h => { const n = innerWidth < 640 ? 12 : +h.dataset.embers; h.innerHTML = Array.from({ length: n }, () => `<i style="left:${(Math.random() * 100).toFixed(1)}%;--t:${(7 + Math.random() * 7).toFixed(1)}s;--d:${(-Math.random() * 12).toFixed(1)}s;--x:${(Math.random() * 80 - 40).toFixed(0)}px"></i>`).join('') });
+}
 
 /* ================= scroll reveal ================= */
 var io;
